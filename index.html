@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Factorial Calculator</title><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:24px;line-height:1.5;color:#1f2328}input,button{font:inherit;padding:10px;margin:6px 6px 6px 0}button{cursor:pointer}#result{font-weight:700;margin-top:16px}</style></head>
+<body><h1>Factorial Calculator</h1><p>Enter a whole number to calculate its factorial, written as n!.</p>
+<label>Number <input id="n" type="number" value="6"></label><button id="go">Calculate</button><p id="result" aria-live="polite"></p>
+<script>document.getElementById('go').onclick=()=>{const n=+document.getElementById('n').value,r=document.getElementById('result');if(!Number.isInteger(n)||n<0||n>100){r.textContent='Please enter a whole number from 0 to 100.';return}let f=1n;for(let i=2n;i<=BigInt(n);i++)f*=i;r.textContent=n+'! = '+f.toString();};</script></body></html>
